@@ -1,0 +1,6 @@
+wfdb
+scikit-learn
+matplotlib
+numpy<2
+pandas<3
+torch==2.2.2
