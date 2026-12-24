@@ -23,7 +23,6 @@ On other machines you can drop the pins.)
 5. Evaluate recall per class (not just accuracy), using a patient-wise split
 
 ## Results
-(Fill in after training: recall per class, plain vs weighted, patient split.)
 
 ## Data
 MIT-BIH Arrhythmia Database, PhysioNet. Not included in this repo.
