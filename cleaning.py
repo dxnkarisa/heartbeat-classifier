@@ -26,7 +26,8 @@ X, y, rec_ids = [], [], []
 stats = Counter()
 
 for r in used:
-    signal = wfdb.rdrecord(f"{DB_DIR}/{r}").p_signal[:, 0]       # first channel
+    rec_obj = wfdb.rdrecord(f"{DB_DIR}/{r}")
+    signal = rec_obj.p_signal[:, rec_obj.sig_name.index("MLII")]   # always the MLII lead   
     ann = wfdb.rdann(f"{DB_DIR}/{r}", "atr")
     for pos, sym in zip(ann.sample, ann.symbol):
         stats["annotations seen"] += 1
